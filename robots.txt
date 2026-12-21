@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-nexus-website.netlify.app/sitemap.xml

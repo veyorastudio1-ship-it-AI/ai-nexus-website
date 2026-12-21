@@ -1,0 +1,28 @@
+# AI Nexus
+
+> Open-source, local-first desktop workspace that organizes project context, shared memory, and reference knowledge in SQLite and lets users selectively share context across AI tools without a mandatory cloud server or account.
+
+- Website: https://ai-nexus-website.netlify.app/
+- GitHub Repository: https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project
+- Latest Release (Windows x64): https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project/releases/latest
+- Current Version: v0.3.1
+- License: Apache License 2.0
+- Original Creator: D. Khairul Amar
+
+## Key Features
+- **Project Hub & Project Context**: Organize projects, objectives, background info, and reusable instructions locally in SQLite.
+- **Shared Memory & Knowledge Library**: Store reusable facts, decisions, notes, and technical references.
+- **Plugin Hub & `nexus-mcp` MCP Server**: Connect MCP clients (Claude Desktop, Cursor, VS Code) via read-only STDIO or opt-in local Streamable HTTP (`127.0.0.1` + Bearer token). Deny-by-default allowlist, pending handoff approval queue (`create_handoff`), and append-only local audit log.
+- **AI Bridge**: Transfer structured context packages between different AI platforms (including browser-based AI tools via Quick Handoff Prompt copying).
+- **AI Playground & AI Connections**: Work with connected AI providers locally.
+- **Signed Auto-Updater**: Tauri 2 updater using signed GitHub Release manifests (`latest.json`).
+
+## Tech Stack
+- Desktop App: Tauri 2, React 19, TypeScript, SQLite (Windows 10/11 x64)
+- MCP Server (`packages/nexus-mcp`): Zero-dependency Node.js `>=22.5` (`node:sqlite`, `node:http`, `node:crypto`)
+
+## Documentation
+- Quick Start: https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project/blob/main/docs/user-guide/quick-start.md
+- Architecture: https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project/blob/main/docs/architecture.md
+- Security Baseline: https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project/blob/main/docs/security-baseline.md
+- MCP Server README: https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project/blob/main/packages/nexus-mcp/README.md
