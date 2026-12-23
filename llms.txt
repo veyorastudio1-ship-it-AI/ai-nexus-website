@@ -5,14 +5,14 @@
 - Website: https://ai-nexus-website.netlify.app/
 - GitHub Repository: https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project
 - Latest Release (Windows x64): https://github.com/veyorastudio1-ship-it-AI/ai-nexus-project/releases/latest
-- Current Version: v0.3.1
+- Current Version: v0.4.0
 - License: Apache License 2.0
 - Original Creator: D. Khairul Amar
 
 ## Key Features
 - **Project Hub & Project Context**: Organize projects, objectives, background info, and reusable instructions locally in SQLite.
 - **Shared Memory & Knowledge Library**: Store reusable facts, decisions, notes, and technical references.
-- **Plugin Hub & `nexus-mcp` MCP Server**: Connect MCP clients (Claude Desktop, Cursor, VS Code) via read-only STDIO or opt-in local Streamable HTTP (`127.0.0.1` + Bearer token). Deny-by-default allowlist, pending handoff approval queue (`create_handoff`), and append-only local audit log.
+- **Plugin Hub & `nexus-mcp` MCP Server**: Connect Claude Desktop, Cursor, and VS Code via read-only STDIO, or **ChatGPT Web** via free local OAuth 2.1 (`PKCE S256` + DCR) with a 1-click Cloudflare Quick Tunnel launcher inside the desktop app. Deny-by-default allowlist, pending handoff approval queue (`create_handoff`), and append-only local audit log.
 - **AI Bridge**: Transfer structured context packages between different AI platforms (including browser-based AI tools via Quick Handoff Prompt copying).
 - **AI Playground & AI Connections**: Work with connected AI providers locally.
 - **Signed Auto-Updater**: Tauri 2 updater using signed GitHub Release manifests (`latest.json`).
